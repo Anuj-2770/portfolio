@@ -414,6 +414,8 @@ h1 {
 }
 
 .about-text { color: var(--text-dim); font-size: 16px; max-width: 480px; margin: 0; }
+.about-text + .about-text { margin-top: 14px; }
+.about-text strong { color: var(--text); font-weight: 600; }
 
 /* ============================================
    Education
