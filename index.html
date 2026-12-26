@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Anuj Yadav — Backend Developer</title>
 <meta name="description" content="Portfolio of Anuj Yadav, backend developer building projects with Java, Spring Boot and modern web technologies." />
+<meta name="author" content="Anuj Yadav" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -36,18 +38,72 @@
     <!-- HOME -->
     <section id="home" class="page center-v hero">
       <div class="wrap">
-        <p class="hero-tag">shipping backend systems</p>
-        <span class="badge-open">
-          <span class="badge-dot"></span>
-          Open to work
-        </span>
-        <h1>Anuj Yadav</h1>
-        <p class="hero-role"><span id="typewriter"></span><span class="cursor">|</span></p>
-        <p class="hero-desc">I build server-side systems and APIs with Java and Spring Boot — seeking an entry-level backend developer role while shipping real projects end to end.</p>
-        <div class="hero-links">
-          <a class="btn btn-primary" href="#projects">View projects</a>
-          <a class="btn btn-secondary" href="#contact">Get in touch</a>
-          <a class="btn btn-secondary" href="resume.pdf" download>Download Resume</a>
+        <div class="hero-grid">
+          <div class="hero-main">
+            <div class="hero-status-row">
+              <span class="badge-open">
+                <span class="badge-dot"></span>
+                Open to Backend Roles
+              </span>
+              <span class="hero-location">B.Tech CSE · 2026</span>
+            </div>
+
+            <h1>Anuj Yadav</h1>
+            <p class="hero-role"><span id="typewriter"></span><span class="cursor">|</span></p>
+            <p class="hero-desc">I design and ship reliable server-side systems, RESTful APIs, and database-backed applications using <strong>Java</strong>, <strong>Spring Boot</strong>, and <strong>MySQL</strong> — focused on clean architecture, security, and production deployment.</p>
+
+            <div class="hero-links">
+              <a class="btn btn-primary" href="#projects">View Projects →</a>
+              <a class="btn btn-secondary" href="resume.pdf" download>Download Resume</a>
+              <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+            </div>
+
+            <div class="hero-socials">
+              <a href="https://github.com/Anuj-2770" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <span class="dot-sep">·</span>
+              <a href="https://www.linkedin.com/in/anujyadav9005/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <span class="dot-sep">·</span>
+              <a href="mailto:yadavanuj27a@gmail.com">yadavanuj27a@gmail.com</a>
+            </div>
+          </div>
+
+          <aside class="hero-card" aria-label="Developer overview">
+            <div class="hero-card-header">
+              <span class="card-dots">
+                <i></i><i></i><i></i>
+              </span>
+              <span class="card-title">GET /api/v1/developer</span>
+              <span class="card-status">200 OK</span>
+            </div>
+            <pre class="hero-code"><code>{
+  <span class="code-key">"name"</span>: <span class="code-str">"Anuj Yadav"</span>,
+  <span class="code-key">"role"</span>: <span class="code-str">"Backend Engineer"</span>,
+  <span class="code-key">"stack"</span>: [
+    <span class="code-str">"Java"</span>, <span class="code-str">"Spring Boot"</span>,
+    <span class="code-str">"Spring Security"</span>, <span class="code-str">"MySQL"</span>
+  ],
+  <span class="code-key">"tools"</span>: [
+    <span class="code-str">"JWT"</span>, <span class="code-str">"Gemini API"</span>,
+    <span class="code-str">"Razorpay"</span>, <span class="code-str">"Git"</span>
+  ],
+  <span class="code-key">"status"</span>: <span class="code-str">"Open to work"</span>
+}</code></pre>
+          </aside>
+        </div>
+
+        <div class="hero-metrics">
+          <a class="metric-item" href="#projects">
+            <span class="metric-value">3 Live</span>
+            <span class="metric-label">Deployed full-stack &amp; API projects</span>
+          </a>
+          <a class="metric-item" href="#education">
+            <span class="metric-value">8.1 CGPA</span>
+            <span class="metric-label">B.Tech Computer Science Engineering</span>
+          </a>
+          <a class="metric-item" href="#certificates">
+            <span class="metric-value">10+</span>
+            <span class="metric-label">Verified Java, API &amp; AI certifications</span>
+          </a>
         </div>
       </div>
       <a class="scroll-cue" href="#about" aria-label="Scroll to About">↓</a>
@@ -295,7 +351,7 @@
         </div>
       </div>
       <footer>
-        <p>Built by Anuj Yadav</p>
+        <p>© 2026 Anuj Yadav. All rights reserved.</p>
       </footer>
     </section>
 
