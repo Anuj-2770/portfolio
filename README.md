@@ -2,11 +2,11 @@
 
 Personal portfolio of Anuj Yadav — Backend Developer, built with plain HTML, CSS, and JavaScript.
 
-🔗 **Live site:** [add your Vercel URL here]
+🔗 **Live site:** [https://portfolio-anuj20.vercel.app](https://portfolio-anuj20.vercel.app)
 
 ## About
 
-Backend developer with a B.Tech in Computer Science (2022–2026). I build REST APIs, backend systems, and full-stack apps using Java and Spring Boot. This portfolio showcases my projects, certifications, and education.
+Software Developer at **UML Digitals** with a B.Tech in Computer Science (2022–2026). I build REST APIs, backend systems, and full-stack apps using Java and Spring Boot. This portfolio showcases my experience, projects, certifications, and education.
 
 ## Projects
 
@@ -35,7 +35,8 @@ Backend developer with a B.Tech in Computer Science (2022–2026). I build REST 
 .
 ├── index.html          # Page structure and all sections
 ├── style.css           # Styling, themes, animations
-├── script.js           # Navigation, theme toggle, typewriter
+├── javascript.js       # Navigation, theme toggle, typewriter
+├── vercel.json         # Security headers for Vercel deployment
 ├── profile-photo.png   # Profile photo
 ├── resume.pdf          # Downloadable resume
 └── certificates/       # All certificate PDFs and images
