@@ -62,7 +62,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ----- Typewriter effect for hero role -----
   const typewriterEl = document.getElementById('typewriter');
-  const roles = ['Backend Developer', 'Java & Spring Boot', 'API Builder'];
+  const roles = ['Software Developer', 'Java & Spring Boot', 'Backend & API Engineer'];
   let roleIndex = 0;
   let charIndex = 0;
   let deleting = false;
