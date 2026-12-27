@@ -6,7 +6,7 @@ Personal portfolio of Anuj Yadav — Backend Developer, built with plain HTML, C
 
 ## About
 
-Software Developer at **UML Digitals** with a B.Tech in Computer Science (2022–2026). I build REST APIs, backend systems, and full-stack apps using Java and Spring Boot. This portfolio showcases my experience, projects, certifications, and education.
+Software Developer at **UML Digital** with a B.Tech in Computer Science (2022–2026). I build REST APIs, backend systems, and full-stack apps using Java and Spring Boot. This portfolio showcases my experience, projects, certifications, and education.
 
 ## Projects
 
